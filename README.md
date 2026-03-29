@@ -46,3 +46,5 @@ Este projeto faz parte do meu portfólio prático na área de análise de dados,
 ### 🔖 Tags
 
 `#PowerBI` `#DataAnalytics` `#DataAnalysis` `#BusinessIntelligence` `#Analytics` `#Dados` `#TransiçãoDeCarreira`
+<img width="1920" height="1080" alt="580c9a67-662f-453c-af7b-a2ca8342183c" src="https://github.com/user-attachments/assets/0a0fe0ae-eb5d-44e9-ab5f-004cd9aefe30" />
+
